@@ -6,4 +6,6 @@ Welcome to the PHP_KUST_ADMIN wiki!
 
 [Användarfall Lägga till meny](https://github.com/js223kz/PHP_KUST_ADMIN/wiki/Anv%C3%A4ndarfall-L%C3%A4gga-till-meny)
 
+[Användarfall Ta bort meny](https://github.com/js223kz/PHP_KUST_ADMIN/wiki/Anv%C3%A4ndarfall-Ta-bort-meny)
+
 
