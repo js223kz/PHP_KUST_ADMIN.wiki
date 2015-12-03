@@ -1,1 +1,3 @@
 Welcome to the PHP_KUST_ADMIN wiki!
+
+[Projektbeskrivning](https://github.com/js223kz/PHP_KUST_ADMIN/wiki/Projektbeskrivning)
