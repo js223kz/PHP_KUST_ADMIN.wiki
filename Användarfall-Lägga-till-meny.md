@@ -14,6 +14,7 @@ Menyn sparas i databasen och visas i listan. Formuläret stängs.
 2. Användaren klickar avbryt. Formuläret stängs.
 3. Användaren klickar rensa. Formuläret rensas på innehåll och användaren kan börja om.
 4. Något går fel när menyn ska sparas i databasen. Felmeddelande visas.
+5. Användaren är inte inloggad eller har inget token. Felmeddelande visas.
 
 ### Tester
 Applikationen är manuellt testad enligt det primära och sekundära flödet.
