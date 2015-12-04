@@ -19,7 +19,7 @@ Applikationen är manuellt testad enligt det primära och sekundära flödet.
 ### Säkerhet
 All input strippas på taggar.
 
-Innan menyn kan uppdateras kontrolleras att användaren verkligen är inloggad.
+Innan menyn kan uppdateras kontrolleras att användaren verkligen är inloggad (att användaren är autentisierad och auktoriserad).
 
 Innan menyn kan uppdateras kontrolleras att ett token som skickas med formuläret via ett hidden field är korrekt (Synchronized token pattern). Detta för att motverka en CSRF-attack.
 
