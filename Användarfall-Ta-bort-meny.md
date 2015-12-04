@@ -12,6 +12,7 @@ Menyn raderas från databasen och användaren kommer tillbaka till listan där d
 ### Sekundärt flöde
 1. Användaren klickar ångra och tas tillbaka till vyn med listan.
 2. Något går fel när menyn ska raderas från databasen. Felmeddelande visas.
+3. Användaren är inte inloggad eller har inget token. Felmeddelande visas.
 
 ### Tester
 Applikationen är manuellt testad enligt det primära och sekundära flödet.
