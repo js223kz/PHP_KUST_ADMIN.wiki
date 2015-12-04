@@ -18,7 +18,7 @@ Menyn raderas från databasen och användaren kommer tillbaka till listan där d
 Applikationen är manuellt testad enligt det primära och sekundära flödet.
 
 ### Säkerhet
-Innan menyn kan raderas kontrolleras att användaren verkligen är inloggad.
+Innan menyn kan raderas kontrolleras att användaren verkligen är inloggad (att användaren är autentisierad och auktoriserad).
 
 Innan menyn kan raderas kontrolleras att ett token som skickas med formuläret via ett hidden field är korrekt (Synchronized token pattern). Detta för att motverka en CSRF-attack.
 
