@@ -12,4 +12,8 @@
 
 [Användarfall visa meny](https://github.com/js223kz/PHP_KUST_ADMIN/wiki/Anv%C3%A4ndarfall-Visa-menyer)
 
+### Klassdiagram Logga in
+
+### Klassdiagram CMS Kust
+
 
