@@ -12,7 +12,7 @@
 
 [Användarfall visa meny](https://github.com/js223kz/PHP_KUST_ADMIN/wiki/Anv%C3%A4ndarfall-Visa-menyer)
 
-[Klassdiagram inloggning](https://www.lucidchart.com/invitations/accept/62ecadae-e329-4557-b103-4352f479e703)
+[Klassdiagram inloggning](https://www.lucidchart.com/publicSegments/view/95b7d2f0-eb2e-4e4a-bb16-e4d0990c9c48/image.jpeg)
 
 [Klassdiagram CMS Kust]((https://github.com/js223kz/PHP_KUST_ADMIN/wiki/Anv%C3%A4ndarfall-Visa-menyer))
 
