@@ -10,7 +10,7 @@
 
 [Användarfall Redigera meny](https://github.com/js223kz/PHP_KUST_ADMIN/wiki/Anv%C3%A4ndarfall-Redigera-meny)
 
-[Användarfall visa meny](https://github.com/js223kz/PHP_KUST_ADMIN/wiki/Anv%C3%A4ndarfall-Visa-menyer)
+[Användarfall Visa meny](https://github.com/js223kz/PHP_KUST_ADMIN/wiki/Anv%C3%A4ndarfall-Visa-menyer)
 
 [Klassdiagram inloggning](https://www.lucidchart.com/publicSegments/view/95b7d2f0-eb2e-4e4a-bb16-e4d0990c9c48/image.jpeg)
 
