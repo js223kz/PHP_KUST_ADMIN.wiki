@@ -2,7 +2,7 @@
 Användaren ska vara inloggad.
 
 ### Primärt flöde
-Användaren loggar in och kommer till en administrationssida där listan över veckomenyer visas. Finns inga veckor inlagda visas en annan text som säger att listan är tom.
+Användaren loggar in och kommer till en administrationssida där listan över veckomenyer visas. Listan sorteras efter startdatum.
 
 ### Resultat
 Användaren kan nu välja att lägga till, ta bort eller redigera en meny.
