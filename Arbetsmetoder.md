@@ -16,6 +16,10 @@ Jag tycker det känns omständligt att hantera html-koden som stringar. Det komm
 ### Kodkvalitet
 Jag har verkligen försökt att ha beskrivande variabelnamn, ibland tycker jag att de blev för långa, men bestämde mig för att prioritera förståelsen. Det sista jag gjorde var att plocka bort död kod, samla upprepad kod i hjälpklasser som DatabaseConnection och SecurityToken. Jag är inte helt nöjd med min html-kod som blir alldeles för bred, men det såg bara rörigare ut om jag delade upp den på flera rader.
 
+### Registrera användare
+Det finns en mapp i applikationen som är oanvänd i nuläget. Den heter register och ligger kvar för att jag tänker mig bygga ut applikationen med en admindel enbart för mig. Där jag kan lägga upp användare och dylikt.
+
+
 
 
 
