@@ -14,6 +14,6 @@
 
 [Klassdiagram inloggning](https://www.lucidchart.com/publicSegments/view/95b7d2f0-eb2e-4e4a-bb16-e4d0990c9c48/image.jpeg)
 
-[Klassdiagram Kustadmin Veckomeny](https://www.lucidchart.com/publicSegments/view/3bafa1c7-bbe3-4b67-bc1f-33b9bd706f5b/image.jpeg)
+[Klassdiagram Kustadmin Veckomeny](https://www.lucidchart.com/invitations/accept/619270b9-cfab-45d1-bb6b-6be004c5dd54)
 
 
