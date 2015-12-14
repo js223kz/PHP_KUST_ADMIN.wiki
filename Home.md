@@ -18,4 +18,6 @@
 
 [Klassdiagram Kustadmin Veckomeny](https://www.lucidchart.com/publicSegments/view/9109cc05-d449-43b9-a313-1efab05f73e8/image.jpeg)
 
+[Länk till applikation](http://46.101.116.165/)
+
 
