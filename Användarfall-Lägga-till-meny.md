@@ -4,7 +4,7 @@
 Användaren ska vara inloggad och ha valt att lägga till en meny. En partiell vy med ett formulär visas.
 
 ### Primärt flöde
-Användaren väljer ett veckonummer, med slut- och startdatum från en dropdownlist. Skriver in veckomeny måndag till fredag och klickar på spara.
+Användaren väljer ett veckonummer, med slut- och startdatum från en dropdownlist. Det går enbart att välja ett veckonummer som inte redan finns i listan över menyer. Användaren skriver sedan in veckomeny måndag till fredag och klickar på spara.
 
 ### Resultat
 Menyn sparas i databasen och visas i listan. Formuläret stängs.
